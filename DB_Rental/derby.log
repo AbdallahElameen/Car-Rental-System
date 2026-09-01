@@ -1,0 +1,20 @@
+Sat Apr 25 22:44:53 EEST 2026 : Apache Derby Network Server - 10.11.1.2 - (1629631) started and ready to accept connections on port 1527
+----------------------------------------------------------------
+Sat Apr 25 22:46:18 EEST 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.11.1.2 - (1629631): instance a816c00e-019d-c62c-6be5-ffffb73fa82e 
+on database directory C:\Users\PC\OneDrive - The British University in Egypt\Desktop\SWE Project\DB_Rental\Car_Rental with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@105be200 
+Loaded from file:/C:/Program%20Files/Java/jre1.8.0_251/db/lib/derby.jar
+java.vendor=Eclipse Adoptium
+java.runtime.version=25.0.2+10-LTS
+user.dir=C:\Program Files\Java\jre1.8.0_251\db
+os.name=Windows 11
+os.arch=amd64
+os.version=10.0
+derby.system.home=C:\Users\PC\OneDrive - The British University in Egypt\Desktop\SWE Project\DB_Rental
+Database Class Loader started - derby.database.classpath=''
+----------------------------------------------------------------
+Sat Apr 25 22:55:55 EEST 2026: Shutting down Derby engine
+----------------------------------------------------------------
+Sat Apr 25 22:55:55 EEST 2026:
+Shutting down instance a816c00e-019d-c62c-6be5-ffffb73fa82e on database directory C:\Users\PC\OneDrive - The British University in Egypt\Desktop\SWE Project\DB_Rental\Car_Rental with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@105be200 
+----------------------------------------------------------------
